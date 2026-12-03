@@ -1,6 +1,3 @@
-\# HW5 - EDA with Python
+# HW5 - EDA with Python
 
-
-
-GitHub repo: https://github.com/sayachit-creator/hw5\_eda\_python
-
+GitHub repo : https://github.com/sayachit-creator/hw5_eda_python
